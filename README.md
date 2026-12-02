@@ -4,7 +4,7 @@ An Arc-style layout for [Herdr](https://herdr.dev), forked from [eznix86/herdr-a
 
 ## Screenshots
 
-Herdr 0.1.23 on macOS. The space is a throwaway demo repo.
+Herdr 0.1.18 with herdr-core 0.1.23 on macOS. The space is a throwaway demo repo.
 
 ![Arc Ext sidebar](screenshots/arc-ext-sidebar.png)
 
